@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小米的ximg玩具日记_小米玩具收藏记录_儿童积木益智玩具</title>
+<meta name="description" content="小米的ximg玩具日记是一个关于积木、拼装与益智玩具的品牌站点，记录小米的玩具收藏故事、开箱体验、亲子拼搭指南与安全选购建议。">
+<meta name="keywords" content="小米的ximg玩具日记,玩具日记,积木玩具,益智玩具,拼装玩具,亲子玩具">
+<link rel="canonical" href="https://example.com/ximg-toy-diary/">
+<meta property="og:title" content="小米的ximg玩具日记_小米玩具收藏记录_儿童积木益智玩具">
+<meta property="og:description" content="记录小米的积木与益智玩具收藏故事、拼装心得与安全选购建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b4bb3;
+  --accent:#ff7a45;
+  --accent-2:#12b886;
+  --ink:#151b2d;
+  --ink-2:#3a4359;
+  --muted:#6b7488;
+  --surface:#ffffff;
+  --surface-2:#f4f7fc;
+  --surface-3:#eaf1fb;
+  --line:#dbe4f0;
+  --radius:16px;
+  --shadow-sm:0 2px 8px rgba(21,27,45,.06);
+  --shadow-md:0 10px 28px rgba(21,27,45,.10);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:#cfe0ff;color:var(--ink);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.3rem,3vw,1.95rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-dark);background:var(--surface-3);border-radius:999px;padding:.32em .9em;margin-bottom:.6em;font-weight:700;
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--ink);}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.06em;}
+.nav-toggle{
+  display:none;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;
+  width:2.8rem;height:2.6rem;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;padding:0;
+}
+.nav-toggle span{display:block;width:1.2rem;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--surface-3);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.is-active{background:var(--brand);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(31,111,235,.14),transparent 46%),
+    radial-gradient(circle at 4% 86%,rgba(255,122,69,.13),transparent 44%),
+    linear-gradient(180deg,#fbfdff,#eff5fd);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero h1{margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:1.06rem;color:var(--ink-2);max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .15s,box-shadow .2s,background .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-md);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--surface-3);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;list-style:none;padding:0;}
+.hero-stats li{min-width:6.5rem;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-md);border:1px solid rgba(255,255,255,.7);background:#fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- section basics ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-head p{color:var(--ink-2);margin-bottom:0;}
+.alt{background:var(--surface-2);border-block:1px solid var(--line);}
+
+/* ---------- filters ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;box-shadow:var(--shadow-sm);flex:1 1 15rem;max-width:26rem;}
+.search-box input{flex:1;border:0;outline:none;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink);padding:.25rem 0;}
+.search-box svg{flex:0 0 auto;width:1.05rem;height:1.05rem;fill:var(--muted);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--muted);margin:.2rem 0 1.2rem;}
+
+/* ---------- diary cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:#c3d7f7;}
+.card-media{position:relative;overflow:hidden;background:var(--surface-3);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,27,45,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22em .7em;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.35em;font-size:1.08rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;font-size:.82rem;color:var(--muted);}
+.card-actions{display:flex;gap:.4rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:#ffe9e0;border-color:#ffc2aa;color:#c2410c;}
+.act.saved{background:#e6f7f0;border-color:#a8e6cd;color:#0a7a54;}
+.act .ic{font-size:.9rem;line-height:1;}
+.empty-note{
+  display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.is-visible{display:block;}
+
+/* ---------- feature / guide columns ---------- */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.4rem;}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.4rem;
+  box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s;
+}
+.panel:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+.panel h3{display:flex;align-items:center;gap:.5rem;}
+.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);flex:0 0 auto;}
+.dot.g{background:var(--accent-2);}
+.dot.b{background:var(--brand);}
+.panel ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem;}
+.panel li{margin-bottom:.35rem;}
+
+/* ---------- timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),#cfe0ff);}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.5rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.2em;font-size:1.02rem;}
+.timeline time{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em;}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin-bottom:0;}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem;max-width:60rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm);}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:transparent;border:0;padding:1rem 1.2rem;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;text-align:left;
+}
+.faq-q:hover{background:var(--surface-2);}
+.faq-q .pm{font-size:1.2rem;color:var(--brand);transition:transform .25s;line-height:1;}
+.faq-q[aria-expanded="true"] .pm{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s ease;}
+.faq-a.is-open{max-height:22rem;padding:0 1.2rem 1.1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ---------- subscribe / cta ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#3f8cf5);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);box-shadow:var(--shadow-md);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.9);margin-bottom:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 12rem;padding:.7rem .9rem;border-radius:12px;border:0;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.cta-form .btn{background:#fff;color:var(--brand-dark);}
+.cta-form .btn:hover{background:#eaf1fb;transform:translateY(-2px);}
+.form-msg{font-size:.85rem;color:#fff;margin-top:.6rem;min-height:1.2em;font-weight:600;}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.6rem);
+  background:rgba(21,27,45,.94);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-md);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  font-size:1.05rem;box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0f1626;color:#c3cbdb;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.04em;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9b3c6;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#c3cbdb;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8d98ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .header-inner{align-items:center;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-md);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:26rem;}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.7rem .9rem;font-size:1rem;}
+  .toolbar{align-items:stretch;}
+  .search-box{max-width:none;flex-basis:100%;}
+  .card-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  .timeline::before{left:.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-stats li{min-width:45%;}
+  .btn{width:100%;}
+  .hero-actions{flex-direction:column;}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小米的ximg玩具日记 首页">
+      <span class="logo-mark" aria-hidden="true">米</span>
+      <span>小米的ximg玩具日记<small>积木 · 拼装 · 益智陪伴</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#diary" class="is-active">玩具日记</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#timeline">收藏年表</a></li>
+        <li><a href="#family">亲子拼搭</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">XIMG Toy Diary</span>
+        <h1 id="heroTitle">小米的ximg玩具日记：把每一块积木都写成故事</h1>
+        <p class="hero-lead">这里记录小米从第一盒启蒙积木到成套拼装模型的全过程。小米的ximg玩具日记不只讲“买了什么”，更关心一件益智玩具如何陪孩子建立专注力、空间感与耐心，也帮家长把“安全选购”这件事想明白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#diary">查看全部玩具日记</a>
+          <a class="btn btn-ghost" href="#guide">学习选购方法</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>128</b><span>篇玩具日记</span></li>
+          <li><b>46</b><span>套实测积木</span></li>
+          <li><b>7年</b><span>持续拼搭记录</span></li>
+          <li><b>3–12岁</b><span>覆盖适龄区间</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=900&q=70"
+             alt="小米的ximg玩具日记封面：桌面上摆开的彩色塑料积木与正在拼装的模型" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- DIARY -->
+  <section id="diary" aria-labelledby="diaryTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Toy Diary</span>
+        <h2 id="diaryTitle">玩具日记精选：每一篇都是真实的拼搭现场</h2>
+        <p>小米的ximg玩具日记按“开启体验—拼装过程—玩后评价”三个环节书写，覆盖启蒙大颗粒、机械齿轮、造型拼装与桌游四类。你可以用下方搜索框或标签快速筛选，找到与孩子年龄段匹配的那一篇。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索日记标题、玩具类型……" aria-label="搜索玩具日记">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按玩具类型筛选">
+          <button class="tag is-active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="启蒙" type="button">启蒙积木</button>
+          <button class="tag" data-tag="机械" type="button">机械齿轮</button>
+          <button class="tag" data-tag="造型" type="button">造型拼装</button>
+          <button class="tag" data-tag="桌游" type="button">益智桌游</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 篇精选日记。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card reveal" data-tag="启蒙" data-keywords="大颗粒 启蒙积木 三岁 安全 圆角">
+          <div class="card-media">
+            <span class="card-badge">启蒙积木</span>
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=700&q=70"
+                 alt="小米的ximg玩具日记：孩子在客厅地垫上拼搭大颗粒启蒙积木" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>第一盒大颗粒启蒙积木：从乱搭到有名字的小房子</h3>
+            <p>三岁阶段最怕颗粒太小、边角太硬。这盒大颗粒积木的圆角与卡扣阻尼让小米第一次成功了“叠三层不塌”，日记里记录了七天搭房子的全过程。</p>
+            <div class="card-meta">
+              <span>适龄 3+</span>
+              <div class="card-actions">
+                <button class="act like-btn" type="button" aria-label="为这篇日记点赞"><span class="ic" aria-hidden="true">♡</span><span class="like-num">42</span></button>
+                <button class="act save-btn" type="button" aria-label="收藏这篇日记"><span class="ic" aria-hidden="true">☆</span><span class="save-txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="机械" data-keywords="齿轮 机械 传动 动手 逻辑">
+          <div class="card-media">
+            <span class="card-badge">机械齿轮</span>
+            <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=700&q=70"
+                 alt="小米的ximg玩具日记：机械齿轮积木组件与传动结构特写" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>齿轮组的秘密：为什么小米坚持把传动手臂倒着装</h3>
+            <p>齿轮咬合顺序一旦装反，整组结构就卡死。小米用了两晚才明白“小齿轮带大齿轮会变慢”，这篇日记把失败的三次拆装都留了下来。</p>
+            <div class="card-meta">
+              <span>适龄 6+</span>
+              <div class="card-actions">
+                <button class="act like-btn" type="button" aria-label="为这篇日记点赞"><span class="ic" aria-hidden="true">♡</span><span class="like-num">67</span></button>
+                <button class="act save-btn" type="button" aria-label="收藏这篇日记"><span class="ic" aria-hidden="true">☆</span><span class="save-txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="造型" data-keywords="造型 拼装 场景 耐心 说明书">
+          <div class="card-media">
+            <span class="card-badge">造型拼装</span>
+            <img src="https://images.unsplash.com/photo-1560840067-ddcaeb7831d2?auto=format&fit=crop&w=700&q=70"
+                 alt="小米的ximg玩具日记：已完成的造型拼装模型摆在书架上的场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>三百片造型拼装：一条用八小时读完的说明书</h3>
+            <p>从编号分袋到颜色分类，造型拼装考的是耐心而不是手速。小米把说明书折角标记重点步骤，这套方法后来成了我们家的固定流程。</p>
+            <div class="card-meta">
+              <span>适龄 8+</span>
+              <div class="card-actions">
+                <button class="act like-btn" type="button" aria-label="为这篇日记点赞"><span class="ic" aria-hidden="true">♡</span><span class="like-num">53</span></button>
+                <button class="act save-btn" type="button" aria-label="收藏这篇日记"><span class="ic" aria-hidden="true">☆</span><span class="save-txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="桌游" data-keywords="桌游 益智 家庭 规则 思维">
+          <div class="card-media">
+            <span class="card-badge">益智桌游</span>
+            <img src="https://images.unsplash.com/photo-1611371805429-8b5c1b2c8d16?auto=format&fit=crop&w=700&q=70"
+                 alt="小米的ximg玩具日记：晚间家庭时间一起玩益智桌游与卡牌" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>周五桌游夜：一局三十分钟的思维训练</h3>
+            <p>规则简单、回合短的益智桌游更适合低龄家庭。我们固定每周五玩一局，小米负责记分，输了也不哭，日记里写了他自己总结的三条“赢牌经验”。</p>
+            <div class="card-meta">
+              <span>适龄 5+</span>
+              <div class="card-actions">
+                <button class="act like-btn" type="button" aria-label="为这篇日记点赞"><span class="ic" aria-hidden="true">♡</span><span class="like-num">38</span></button>
+                <button class="act save-btn" type="button" aria-label="收藏这篇日记"><span class="ic" aria-hidden="true">☆</span><span class="save-txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="启蒙" data-keywords="启蒙 收纳 分类 习惯 大颗粒">
+          <div class="card-media">
+            <span class="card-badge">启蒙积木</span>
+            <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=700&q=70"
+                 alt="小米的ximg玩具日记：分类收纳盒里按颜色与形状摆放的积木颗粒" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>先说收纳再谈搭：一套让积木回归分格的分类法</h3>
+            <p>玩具越买越多，真正决定复玩率的是收得回去。小米的ximg玩具日记总结了三层分类：形状、颜色、场景，配合透明分格盒，取用时间从十分钟缩短到两分钟。</p>
+            <div class="card-meta">
+              <span>适龄 3+</span>
+              <div class="card-actions">
+                <button class="act like-btn" type="button" aria-label="为这篇日记点赞"><span class="ic" aria-hidden="true">♡</span><span class="like-num">29</span></button>
+                <button class="act save-btn" type="button" aria-label="收藏这篇日记"><span class="ic" aria-hidden="true">☆</span><span class="save-txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="机械" data-keywords="机械 改造 创意 结构 动手">
+          <div class="card-media">
+            <span class="card-badge">机械齿轮</span>
+            <img src="https://images.unsplash.com/photo-1581557991964-125469da3b8a?auto=format&fit=crop&w=700&q=70"
+                 alt="小米的ximg玩具日记：利用积木零件改装的机械臂小装置" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>把说明书扔掉之后：小米给机械臂加了个钩子</h3>
+            <p>按图拼装只是起点。小米拆掉原来的夹爪，用剩余零件做出挂钩，虽然抬不起来，但结构逻辑说得通。这一篇专门讲“允许孩子改坏一次”的价值。</p>
+            <div class="card-meta">
+              <span>适龄 7+</span>
+              <div class="card-actions">
+                <button class="act like-btn" type="button" aria-label="为这篇日记点赞"><span class="ic" aria-hidden="true">♡</span><span class="like-num">45</span></button>
+                <button class="act save-btn" type="button" aria-label="收藏这篇日记"><span class="ic" aria-hidden="true">☆</span><span class="save-txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的玩具日记，试试更换关键词或切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Buying Guide</span>
+        <h2 id="guideTitle">选购指南：把“好看”变成“合适”</h2>
+        <p>小米的ximg玩具日记在挑选积木与益智玩具时，会先看四件事：适龄、材质、结构与耐用度。下面把我们的判断标准整理成可以直接照做的清单，减少冲动购买与闲置。</p>
+      </div>
+      <div class="cols">
+        <div class="panel reveal">
+          <h3><span class="dot" aria-hidden="true"></span>第一步：先看适龄标识</h3>
+          <ul>
+            <li>小件积木建议 6 岁以上，3 岁前优先大颗粒。</li>
+            <li>标识上的“3+”不是建议，而是安全底线。</li>
+            <li>跨龄玩具先确认小零件能否被吞咽。</li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3><span class="dot g" aria-hidden="true"></span>第二步：检查材质与工艺</h3>
+          <ul>
+            <li>塑料件看注塑线是否毛刺，边角是否圆润。</li>
+            <li>木质件关注漆面气味与甲醛检测报告。</li>
+            <li>磁力件需确认磁铁完全密封不外露。</li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3><span class="dot b" aria-hidden="true"></span>第三步：评估结构合理性</h3>
+          <ul>
+            <li>卡扣阻尼适中，太松易塌、太紧伤手。</li>
+            <li>说明书步骤是否清晰，编号分袋是否合理。</li>
+            <li>是否有可替换零件，决定后续可玩性。</li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3><span class="dot" aria-hidden="true"></span>第四步：想象复玩场景</h3>
+          <ul>
+            <li>能不能拆掉重装，而不是只能摆着看。</li>
+            <li>能否与其他系列兼容，形成更大的场景。</li>
+            <li>是否有收纳方案，避免颗粒散落失控。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Collection Timeline</span>
+        <h2 id="timelineTitle">小米的收藏年表：七年里玩具审美如何变化</h2>
+        <p>从单纯“能搭起来就好”，到关注结构、比例与可动性，小米的ximg玩具日记一路记下了这些转折。年表按年份整理，适合家长对照孩子的兴趣变化。</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <time datetime="2020">2020 年</time>
+          <h3>启蒙期：大颗粒与色块认知</h3>
+          <p>第一批大颗粒积木只认颜色和形状，拼出简单的塔和桥就是成功。这个阶段重点是手感与安全性，日记里记下了每一种颗粒的数量。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2022">2022 年</time>
+          <h3>造型期：从平面到立体</h3>
+          <p>开始对照说明书完成第一辆小车。小米学会了先分类再拼装，也第一次经历了“少装一个零件”的返工，返工时间被专门记录在日记里。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2024">2024 年</time>
+          <h3>机械期：齿轮与传动结构</h3>
+          <p>机械组件带来的成就感最强，能转起来的结构远比静态模型有趣。这一阶段日记密度最高，尤其是关于卡死的排查过程。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2025">2025 年</time>
+          <h3>改造期：从照着做转向自己设计</h3>
+          <p>开始主动拆改成品，用剩余零件做钩子、滑轨与小机关。我们减少购买、增加复用，收藏数量下降但复玩率明显提升。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026">2026 年</time>
+          <h3>共建期：把玩具日记分享出去</h3>
+          <p>小米的ximg玩具日记开始对外开放，家长与孩子一起投稿拼搭记录。我们更关注“过程是否被看见”，而不只是最终成品的照片。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAMILY -->
+  <section id="family" class="alt" aria-labelledby="familyTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Play Together</span>
+        <h2 id="familyTitle">亲子拼搭：家长只需要做三件事</h2>
+        <p>很多家长担心自己拼不过孩子，其实拼搭时的角色不是“教练”而是“同伴”。小米的ximg玩具日记记录的家庭实践里，家长只要做好三件事，孩子就能更愿意坚持。</p>
+      </div>
+      <div class="cols">
+        <div class="panel reveal">
+          <h3><span class="dot b" aria-hidden="true"></span>一、把步骤拆短</h3>
+          <p>三百片的造型拼装不必一次完成。我们一次只拼两个编号袋，二十分钟收工，第二天继续。拆短之后，孩子的挫败感明显下降，也更容易记住昨天做到哪一步。</p>
+        </div>
+        <div class="panel reveal">
+          <h3><span class="dot g" aria-hidden="true"></span>二、允许小错误发生</h3>
+          <p>装反齿轮、插错轴，这些都不是需要立刻纠正的问题。让结构真的卡住一次，比口头提醒十遍更有效。日记里我们专门记录了失败原因，作为下一次的参照。</p>
+        </div>
+        <div class="panel reveal">
+          <h3><span class="dot" aria-hidden="true"></span>三、让成品被使用</h3>
+          <p>拼好的小车要有跑道，做好的人偶要摆进场景。我们会为成品留一块展示区，每周轮换一次。被使用的玩具才不会被闲置，这也是小米的ximg玩具日记强调复玩率的原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于玩具日记与积木的那些疑问</h2>
+        <p>以下问题来自家长留言与我们自己的踩坑经历，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">小米的ximg玩具日记推荐的玩具价格区间是多少？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们更看重单位陪伴时长，而不是单价。启蒙大颗粒多集中在百元以内，造型拼装依据零件数量浮动，机械结构类往往稍高。日记里每篇都会写清实际入手价与复玩次数，方便你判断是否值得。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">积木散落一地，怎样让孩子愿意主动收纳？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键是把收纳容器放在拼搭区手边，并按形状或颜色固定分格。孩子最怕“收得很麻烦”，所以每格只放一类，盒盖透明可看见。我们家坚持了半年，现在收拾玩具基本不用大人提醒。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">孩子拼到一半想放弃，应该接手帮他完成吗？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们通常不直接接手，而是把剩下的步骤再切小。比如把“做完这一页”改成“先找到这五颗零件”。降低单次任务量比代劳更能保住孩子的完成感，这也是拼搭日记里反复出现的经验。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一套益智玩具是否适合自家孩子？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先看适龄标识，再看说明书页数，最后看零件兼容性。页数太多往往意味着需要家长长时间陪同；兼容性决定它能否与家里已有玩具组合出更大场景。三项都合适，复玩率通常不会低。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">可以把自己的拼搭记录投稿到小米的ximg玩具日记吗？<span class="pm" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们欢迎真实的失败过程与返工记录，而不只是完成照。投稿时附上孩子年龄段、拼装时长与最难的步骤，我们会按“开启体验—过程—玩后评价”的结构整理后发布，并注明作者与记录时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="joinTitle">加入小米的玩具日记社群</h2>
+          <p>每月我们会整理一次上新与复玩复盘，也会在群里发起“一周一套积木”的拼搭挑战。留下邮箱，即可收到本月玩具日记合集与安全选购清单。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="joinForm" novalidate>
+            <input type="email" id="joinEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">订阅日记</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于小米的ximg玩具日记</h4>
+        <p>一个持续七年的积木与益智玩具记录站点，关注安全选购、拼搭方法与亲子陪伴，把每一次拆装都留下来。</p>
+      </div>
+      <div>
+        <h4>日记栏目</h4>
+        <ul>
+          <li><a href="#diary">玩具日记精选</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#timeline">收藏年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用入口</h4>
+        <ul>
+          <li><a href="#family">亲子拼搭方法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅与投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <p>页面记录适用于积木、拼装与益智桌游的日常陪伴，购买前请以产品标识与检测报告为准。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小米的ximg玩具日记 · 保留所有权利</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小米的ximg玩具日记",
+  "alternateName": "小米玩具收藏记录",
+  "url": "https://example.com/ximg-toy-diary/",
+  "description": "小米的ximg玩具日记记录积木、拼装与益智玩具的收藏故事、开箱体验、安全选购建议与亲子拼搭方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小米的ximg玩具日记",
+    "url": "https://example.com/ximg-toy-diary/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/ximg-toy-diary/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive() {
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function (s) { if (s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function (a) {
+      var on = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('is-active', !!on);
+    });
+  }
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '') + ' ' + card.dataset.tag).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    emptyNote.classList.toggle('is-visible', shown === 0);
+    if (q) {
+      filterNote.textContent = '搜索“' + searchInput.value.trim() + '”，找到 ' + shown + ' 篇相关日记' + (activeTag !== 'all' ? '（标签：' + activeTag + '）' : '') + '。';
+    } else if (activeTag !== 'all') {
+      filterNote.textContent = '当前展示“' + activeTag + '”分类下的日记，共 ' + shown + ' 篇。';
+    } else {
+      filterNote.textContent = '当前展示全部 ' + shown + ' 篇精选日记。';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function (e) {
+    var btn = e.target.closest('.tag');
+    if (!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function (b) { b.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  cards.forEach(function (card) {
+    var likeBtn = card.querySelector('.like-btn');
+    var likeNum = card.querySelector('.like-num');
+    var saveBtn = card.querySelector('.save-btn');
+    var saveTxt = card.querySelector('.save-txt');
+
+    likeBtn.addEventListener('click', function () {
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(likeNum.textContent, 10) || 0;
+      likeNum.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      likeBtn.querySelector('.ic').textContent = liked ? '♥' : '♡';
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这篇玩具日记' : '已取消点赞');
+    });
+
+    saveBtn.addEventListener('click', function () {
+      var saved = saveBtn.classList.toggle('saved');
+      saveTxt.textContent = saved ? '已收藏' : '收藏';
+      saveBtn.querySelector('.ic').textContent = saved ? '★' : '☆';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入我的玩具收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function (e) {
+    var q = e.target.closest('.faq-q');
+    if (!q) return;
+    var panel = q.nextElementSibling;
+    var expanded = q.getAttribute('aria-expanded') === 'true';
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function (btn) {
+      if (btn !== q) {
+        btn.setAttribute('aria-expanded', 'false');
+        btn.nextElementSibling.classList.remove('is-open');
+      }
+    });
+    q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    panel.classList.toggle('is-open', !expanded);
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，本月玩具日记合集将发送至 ' + v;
+    joinForm.reset();
+    showToast('订阅成功，感谢关注小米的ximg玩具日记');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 滚动显现 ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
