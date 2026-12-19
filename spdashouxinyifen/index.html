@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sp打手心_sp打手心教程与安全指南_sp打手心应用场景解析</title>
+<meta name="description" content="sp打手心主题站点，汇集sp打手心玩法教程、安全注意事项、适用场景与社区经验分享，帮助你了解这一小众兴趣表达的边界与礼仪。">
+<meta name="keywords" content="sp打手心,sp打手心教程,sp打手心安全指南,sp打手心场景,sp打手心社区">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="sp打手心_兴趣表达的边界与礼仪">
+<meta property="og:description" content="关于sp打手心的系统介绍：教程要点、安全守则、场景特点与常见问题。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7c3aed;
+  --brand-dark:#5b21b6;
+  --brand-soft:#ede9fe;
+  --accent:#f97316;
+  --accent-soft:#ffedd5;
+  --ink:#1f2937;
+  --ink-soft:#4b5563;
+  --line:#e5e7eb;
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(31,41,55,.08);
+  --shadow-hover:0 12px 30px rgba(31,41,55,.16);
+  font-size:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;
+  font-size:.8rem;
+  padding:.35rem 1rem;
+  text-align:center;
+  letter-spacing:.02em;
+}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:.6rem 1rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.logo{
+  font-size:1.22rem;
+  font-weight:800;
+  letter-spacing:.04em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand-soft);
+  color:var(--brand-dark);
+  border:1px solid #d8cffa;
+  border-radius:10px;
+  padding:.45rem .8rem;
+  font-size:.9rem;
+  font-weight:600;
+  cursor:pointer;
+}
+nav.primary-nav ul{
+  list-style:none;
+  display:flex;
+  gap:.3rem;
+  margin:0;padding:0;
+}
+nav.primary-nav a{
+  display:block;
+  padding:.45rem .7rem;
+  border-radius:8px;
+  color:var(--ink-soft);
+  font-size:.92rem;
+  font-weight:600;
+}
+nav.primary-nav a:hover,
+nav.primary-nav a:focus{
+  background:var(--brand-soft);
+  color:var(--brand-dark);
+  text-decoration:none;
+}
+
+/* 主体 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1rem;}
+section{padding:3rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:1.65rem;
+  margin:0 0 .5rem;
+  letter-spacing:.01em;
+}
+.section-head h2 span{color:var(--brand);}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(124,58,237,.16),transparent 42%),
+    radial-gradient(circle at 88% 82%,rgba(249,115,22,.14),transparent 45%),
+    #ffffff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2.2rem;
+  align-items:center;
+}
+.hero h1{
+  font-size:2.1rem;
+  line-height:1.35;
+  margin:.4rem 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;
+  color:var(--brand);
+  background:linear-gradient(transparent 62%,var(--brand-soft) 62%);
+}
+.hero .eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.14em;
+  color:var(--accent);
+  background:var(--accent-soft);
+  padding:.25rem .7rem;
+  border-radius:999px;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1rem;}
+.hero-actions{
+  display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;
+}
+.btn{
+  display:inline-block;
+  padding:.65rem 1.25rem;
+  border-radius:10px;
+  font-weight:700;
+  font-size:.93rem;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#d8cffa;}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+  background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  font-size:.78rem;color:var(--ink-soft);
+  padding:.55rem .8rem;border-top:1px solid var(--line);
+}
+
+/* 数据条 */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1rem;
+  margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem 1rem;
+  text-align:center;
+}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.stat span{font-size:.78rem;color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-hover);
+  border-color:#d8cffa;
+}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1rem 1.1rem 1.15rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin:.1rem 0 .45rem;font-size:1.05rem;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.15rem .6rem;border-radius:999px;
+  margin-bottom:.5rem;align-self:flex-start;
+}
+.card-meta{
+  margin-top:.85rem;display:flex;align-items:center;justify-content:space-between;
+  font-size:.78rem;color:var(--ink-soft);
+}
+.like-btn{
+  border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.22rem .7rem;
+  font-size:.78rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* 列表/筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+  margin-bottom:1.2rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.84rem;font-weight:600;
+  cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;}
+.search-box{
+  flex:1;min-width:180px;
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:10px;background:#fff;
+  padding:.3rem .6rem;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.9rem;padding:.28rem;font-family:inherit;
+  background:transparent;color:var(--ink);
+}
+.search-box span{font-size:.82rem;color:var(--ink-soft);}
+
+/* 文章块 */
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.article-card h3{margin:.1rem 0 .5rem;font-size:1.05rem;}
+.article-card p{color:var(--ink-soft);font-size:.9rem;margin:.3rem 0;}
+.article-card .row{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.7rem;align-items:center;
+  font-size:.78rem;color:var(--ink-soft);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:8px;padding:.25rem .6rem;font-size:.78rem;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.on{background:var(--brand-soft);border-color:#c9b8fb;color:var(--brand-dark);font-weight:700;}
+
+/* 指南步骤 */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.step h3{margin:.1rem 0 .4rem;font-size:1rem;}
+.step h3 b{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:1.5rem;height:1.5rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;margin-right:.5rem;
+}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.97rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .icon{color:var(--brand);font-size:1.1rem;transition:transform .2s ease;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1rem;}
+
+/* 提示条 */
+.notice{
+  background:linear-gradient(135deg,var(--brand-soft),#fff);
+  border:1px dashed #c9b8fb;border-radius:var(--radius);
+  padding:1.1rem 1.2rem;font-size:.92rem;color:var(--ink-soft);
+}
+.notice strong{color:var(--brand-dark);}
+
+/* 订阅/搜索区 */
+.cta-banner{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#9333ea);
+  color:#fff;border-radius:var(--radius);
+  padding:1.8rem 1.6rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta-banner h2{margin:0 0 .4rem;font-size:1.4rem;color:#fff;}
+.cta-banner p{margin:0;font-size:.92rem;opacity:.92;}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1;min-width:150px;border-radius:10px;border:none;padding:.65rem .8rem;
+  font-size:.9rem;font-family:inherit;
+}
+.cta-form button{
+  border:none;border-radius:10px;background:var(--accent);color:#fff;
+  font-weight:700;padding:.65rem 1.2rem;cursor:pointer;font-family:inherit;
+  transition:background .18s ease;
+}
+.cta-form button:hover{background:#ea580c;}
+
+/* 页脚 */
+footer{
+  background:#1b1530;color:#c7c1dd;margin-top:1rem;
+  padding:2.2rem 0 1.2rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+footer h4{color:#fff;margin:.1rem 0 .6rem;font-size:.98rem;}
+footer p{font-size:.85rem;margin:.2rem 0;line-height:1.9;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer a{color:#b7aee0;font-size:.85rem;}
+footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  margin-top:1.6rem;padding-top:1rem;
+  font-size:.78rem;color:#9b94b8;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1530;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.85rem;opacity:0;pointer-events:none;transition:all .25s ease;
+  z-index:99;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:80;
+  width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .cta-banner{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.primary-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 1rem 1rem;
+  }
+  nav.primary-nav.open{display:block;}
+  nav.primary-nav ul{flex-direction:column;gap:.15rem;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .hero h1{font-size:1.6rem;}
+  .section-head h2{font-size:1.35rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"sp打手心",
+  "url":"https://example.com/spdashouxin",
+  "description":"sp打手心主题站点，围绕sp打手心教程、安全指南、应用场景与社区经验展开系统介绍。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"sp打手心兴趣表达研究小组"
+  },
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">sp打手心 · 兴趣表达研究站 · 更新于 2026 年 12 月 3 日</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>sp打手心</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#understand">主题解读</a></li>
+        <li><a href="#guide">实践指南</a></li>
+        <li><a href="#scenes">场景栏目</a></li>
+        <li><a href="#articles">社区资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">SP · 小众兴趣表达</span>
+          <h1 id="hero-title">sp打手心：一份关于<em>边界、礼仪与安全</em>的系统解读</h1>
+          <p class="lead">sp打手心是近年来在兴趣社群中被反复讨论的话题词。它指向的不是单一的“动作”，而是一整套建立在自愿、沟通与信任之上的互动方式。本页面围绕sp打手心教程要点、安全守则、适用场景与常见疑问，做一次尽量克制的梳理，帮助初次接触者建立正确的认知框架，也帮助老手回看自己的习惯。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#guide">查看实践指南</a>
+            <a class="btn btn-ghost" href="#scenes">浏览场景栏目</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>6</strong><span>内容板块</span></div>
+            <div class="stat"><strong>12</strong><span>场景案例</span></div>
+            <div class="stat"><strong>8</strong><span>安全守则</span></div>
+            <div class="stat"><strong>2026</strong><span>持续更新</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="安静桌面上的笔记本与茶杯，象征sp打手心话题需要冷静、克制的阅读与思考">
+          <figcaption>sp打手心讨论的第一原则：冷静、克制、先沟通后行动。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题解读 -->
+  <section id="understand" aria-labelledby="understand-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="understand-title">先理解，再<em style="font-style:normal;color:var(--brand)">实践</em>：sp打手心的三个基本认知</h2>
+        <p>很多误解来自“只看到动作本身”。sp打手心的核心其实在动作之前和之后：事先的确认、事中的分寸、事后的照护。下面三点，是理解这一主题的入门钥匙。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="两人面对面交谈的场景，用于说明sp打手心之前需要充分沟通与确认">
+          <div class="card-body">
+            <span class="tag">认知一</span>
+            <h3>自愿是唯一的前提</h3>
+            <p>任何关于sp打手心的讨论，都必须以“双方充分知情且自愿”为起点。自愿不是一次性的点头，而是可以在任何时候喊停、调整、退出的持续同意。没有这个前提，其他一切经验都无法成立。</p>
+            <div class="card-meta">
+              <span>阅读约 3 分钟</span>
+              <button class="like-btn" data-like="0">赞 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="笔记本与笔记录要点，对应sp打手心学习中的记录与复盘习惯">
+          <div class="card-body">
+            <span class="tag">认知二</span>
+            <h3>分寸比力度更重要</h3>
+            <p>sp打手心的“度”从来不是数值问题，而是感受问题。同样的力度，在不同人、不同状态下意味完全不同。因此需要事先约定信号词、事后复盘、及时调整，把分寸感当成一项需要长期练习的能力。</p>
+            <div class="card-meta">
+              <span>阅读约 4 分钟</span>
+              <button class="like-btn" data-like="1">赞 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="暖色调室内环境，说明sp打手心之后需要安静恢复与情绪照护">
+          <div class="card-body">
+            <span class="tag">认知三</span>
+            <h3>照护决定体验的质量</h3>
+            <p>一次sp打手心的完整过程，结束之后往往比过程本身更长。补水、保暖、情绪安抚、复盘交流，这些“后置环节”决定了一段体验是被记住为愉快还是被记住为不适。忽略照护，等于只做了半件事。</p>
+            <div class="card-meta">
+              <span>阅读约 3 分钟</span>
+              <button class="like-btn" data-like="2">赞 84</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实践指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">sp打手心实践指南：从<em style="font-style:normal;color:var(--brand)">准备</em>到<em style="font-style:normal;color:var(--brand)">复盘</em>的五个环节</h2>
+        <p>把流程拆开看，sp打手心大致可分为五个环节。每个环节都有清晰的动作清单，照着做即可显著降低风险，也不会让体验变得刻意。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3><b>1</b>沟通与约定</h3>
+          <p>在开始任何sp打手心相关内容之前，先用一句直白的话确认对方意愿，并约定好一个“停”的信号词。信号词要简短易说，且一旦说出必须立即停止，不追问、不辩解。</p>
+        </article>
+        <article class="step">
+          <h3><b>2</b>环境与准备</h3>
+          <p>整理好周围环境，避免尖锐物品与硬物磕碰；提前处理干净双方手部，检查指甲长度。sp打手心的准备不在于“仪式感”，而在于把可控风险提前排除掉。</p>
+        </article>
+        <article class="step">
+          <h3><b>3</b>过程与观察</h3>
+          <p>过程当中始终保持双向反馈，观察对方呼吸、表情与身体状态。力度应由轻至重缓慢过渡，任何异常信号都意味着需要减速或中止，而不是“再坚持一下”。</p>
+        </article>
+        <article class="step">
+          <h3><b>4</b>照护与恢复</h3>
+          <p>结束后第一时间提供清洁、保暖与饮水，帮助对方平复情绪。sp打手心的后半程是安抚，而不是原地复盘对错；把情绪稳定下来，交流才有意义。</p>
+        </article>
+        <article class="step">
+          <h3><b>5</b>复盘与记录</h3>
+          <p>在一两天后做一次轻松的回访，问清感受与边界是否需要调整。把每次sp打手心的感受记录下来，长期看会形成一份只属于你们的参考手册。</p>
+        </article>
+        <article class="step">
+          <h3><b>6</b>边界复核</h3>
+          <p>关系在变，边界也会变。定期核对双方当前对sp打手心内容与强度的接受度，避免沿用旧约定。主动提出“我们重新确认一次”，是成熟而非生疏的表现。</p>
+        </article>
+      </div>
+
+      <div class="notice" style="margin-top:1.4rem;">
+        <strong>安全提示：</strong>sp打手心相关内容应当以自愿、知情、尊重为红线。如出现头晕、呼吸困难、手部麻木或皮肤破损等异常情况，应立即停止并寻求专业医疗帮助。本页面所有内容仅作兴趣表达与知识科普之用。
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景栏目 -->
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="scenes-title">场景栏目：sp打手心在不同情境下的<em style="font-style:normal;color:var(--brand)">分寸</em></h2>
+        <p>同一个主题，放在不同关系与情境里，侧重点并不相同。下面用标签筛选的方式，整理三类常见场景与它们各自的注意点。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部场景</button>
+        <button class="chip" data-filter="partner">伴侣之间</button>
+        <button class="chip" data-filter="friend">朋友之间</button>
+        <button class="chip" data-filter="self">自我练习</button>
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="search" id="sceneSearch" placeholder="搜索场景关键词，如：信号词、复盘" aria-label="搜索场景">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="card" data-cat="partner" data-key="伴侣 信任 信号词 约定">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=800&q=70" alt="两人并肩而坐的安静画面，代表伴侣之间的sp打手心需要信任与约定">
+          <div class="card-body">
+            <span class="tag">伴侣之间</span>
+            <h3>长期关系中的默契与更新</h3>
+            <p>伴侣之间的sp打手心最容易“想当然”。越熟悉越要重新确认，因为默契会随时间漂移。建议每月一次简短对谈，把信号词、力度区间、可接受的频率更新一遍。</p>
+            <div class="card-meta">
+              <span>场景 01</span>
+              <button class="like-btn" data-like="3">赞 152</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="friend" data-key="朋友 轻量 试水 边界">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="朋友围坐交流的场景，对应朋友之间讨论sp打手心时保持轻量与边界">
+          <div class="card-body">
+            <span class="tag">朋友之间</span>
+            <h3>轻量试水，边界优先</h3>
+            <p>朋友情境下的sp打手心，更强调轻量与试探。先以极低强度建立反馈通道，确认双方都舒适后再谈下一步；任何一方出现犹豫，就应当原地停止讨论，不带情绪推进。</p>
+            <div class="card-meta">
+              <span>场景 02</span>
+              <button class="like-btn" data-like="4">赞 118</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="self" data-key="自我 练习 记录 节奏">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="整洁的书桌与日程本，象征自我练习式sp打手心的记录与节奏控制">
+          <div class="card-body">
+            <span class="tag">自我练习</span>
+            <h3>用记录替代硬撑</h3>
+            <p>自我练习类sp打手心，重点在节奏而非强度。给自己设定上限并写下来，练习后记录当时的情绪与身体反应。记录的价值，在于让“今天是不是过头了”有据可查。</p>
+            <div class="card-meta">
+              <span>场景 03</span>
+              <button class="like-btn" data-like="5">赞 87</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="partner" data-key="伴侣 照护 恢复 情绪">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="桌上热饮与暖光，表现sp打手心之后伴侣照护与恢复的温馨氛围">
+          <div class="card-body">
+            <span class="tag">伴侣之间</span>
+            <h3>照护是关系的一部分</h3>
+            <p>结束后的一杯温水、一句“感觉怎么样”，比任何技巧都更能建立安全感。伴侣之间的sp打手心，结束后十分钟的照护，常常决定了整段体验的记忆基调。</p>
+            <div class="card-meta">
+              <span>场景 04</span>
+              <button class="like-btn" data-like="6">赞 141</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="friend" data-key="朋友 反馈 暂停 尊重">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="多人讨论的场景，表现朋友之间处理sp打手心话题时的尊重与暂停机制">
+          <div class="card-body">
+            <span class="tag">朋友之间</span>
+            <h3>把“暂停”练成习惯</h3>
+            <p>朋友之间最容易忽略暂停机制，因为怕显得扫兴。但真正的尊重恰恰体现在敢于喊停。把暂停当成中性词，而非否定，是这段关系里最值得练习的一课。</p>
+            <div class="card-meta">
+              <span>场景 05</span>
+              <button class="like-btn" data-like="7">赞 103</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="self" data-key="自我 情绪 压力 替代">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70" alt="安静冥想的环境，说明自我练习类sp打手心需要关注情绪与压力的来源">
+          <div class="card-body">
+            <span class="tag">自我练习</span>
+            <h3>先问情绪，再谈动作</h3>
+            <p>如果只是因为压力大才想尝试sp打手心，那么先处理情绪来源往往更有效。把主题当作情绪出口之一可以，但不应是唯一出口。自我练习之前，先问一句“我今天真正缺的是什么”。</p>
+            <div class="card-meta">
+              <span>场景 06</span>
+              <button class="like-btn" data-like="8">赞 76</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="sceneEmpty" style="display:none;color:var(--ink-soft);font-size:.9rem;margin-top:1rem;">没有找到匹配的场景，换个关键词试试，比如“信号词”“照护”“复盘”。</p>
+    </div>
+  </section>
+
+  <!-- 社区资讯 -->
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="articles-title">社区资讯与<em style="font-style:normal;color:var(--brand)">经验分享</em></h2>
+        <p>这里整理了近期围绕sp打手心的讨论要点、新手问答与经验随笔。内容以方法论为主，鼓励收藏与分享给有需要的人。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="article-card">
+          <span class="tag">新手问答</span>
+          <h3>第一次接触sp打手心，最该先准备什么？</h3>
+          <p>不是工具，也不是力度表，而是三件事：一句清晰的确认、一个随时可用的信号词、一位愿意在结束后陪你聊十分钟的人。这三样齐了，其余的都可以慢慢摸索。</p>
+          <div class="row">
+            <span>2026-12-01</span>
+            <button class="mini-btn" data-fav="a1">☆ 收藏</button>
+            <button class="mini-btn" data-copy="已复制此文链接到剪贴板">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="tag">经验随笔</span>
+          <h3>为什么重新约定比沿用旧约定更省事</h3>
+          <p>很多不适感来自“以为对方还记得”。把sp打手心的约定当成需要定期刷新的文件，而不是一次性签署的合同，关系里的沟通成本反而会明显下降。</p>
+          <div class="row">
+            <span>2026-11-28</span>
+            <button class="mini-btn" data-fav="a2">☆ 收藏</button>
+            <button class="mini-btn" data-copy="已复制此文链接到剪贴板">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="tag">安全守则</span>
+          <h3>八条红线：sp打手心时必须立即停止的情形</h3>
+          <p>信号词被说出、对方出现明显回避表情、呼吸急促或头晕、手部有破损、环境出现干扰、情绪突然低落、身体其他部位不适、任何一方开始犹豫——这些都值得立即中止。</p>
+          <div class="row">
+            <span>2026-11-24</span>
+            <button class="mini-btn" data-fav="a3">☆ 收藏</button>
+            <button class="mini-btn" data-copy="已复制此文链接到剪贴板">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="tag">经验随笔</span>
+          <h3>记录带来的改变：一本属于两个人的手册</h3>
+          <p>尝试用一页纸记下每次sp打手心的日期、时长、感受与调整建议。三个月后回看，会发现真正有效的规则往往只有三五条，剩下的都是可以删掉的自我加压。</p>
+          <div class="row">
+            <span>2026-11-19</span>
+            <button class="mini-btn" data-fav="a4">☆ 收藏</button>
+            <button class="mini-btn" data-copy="已复制此文链接到剪贴板">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-banner" style="margin-top:1.8rem;">
+        <div>
+          <h2>订阅 sp打手心 更新提醒</h2>
+          <p>新场景案例、安全守则修订与社区问答整理，会以温和的频率推送，绝不打扰。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="email" id="ctaEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">sp打手心<em style="font-style:normal;color:var(--brand)">常见问题</em></h2>
+        <p>以下问题来自社群读者反馈，按出现频率排列。点击问题可展开查看解答。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">sp打手心一定要有固定的力度标准吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不需要。固定数值在现实中几乎无法统一，因为感受因人、因时而异。更实用的做法是设定“可接受区间”和“信号词”，以反馈为准，而不是以力度表为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果对方中途犹豫，还能继续吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不能。犹豫本身就是一种反馈信号，说明当前状态或约定需要调整。正确做法是立即停下，询问原因，再决定是否继续或直接结束。事后不妨把这次犹豫记下来，作为边界更新的参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">结束之后应该聊什么？<span class="icon">+</span></button>
+          <div class="faq-a"><p>先聊身体与情绪状态，再聊感受，最后才谈调整。顺序很重要：先把人照顾好，再谈内容优化。不要在对方还未平复时追问细节，那样容易带来额外压力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个人可以练习吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以，但要以低强度与自我记录为主，并给自己设定明确上限。独自练习时缺少即时反馈，因此记录与事后复盘显得格外重要，必要时可暂停一段时间观察状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样才能让讨论这件事不尴尬？<span class="icon">+</span></button>
+          <div class="faq-a"><p>把它当成一件需要双方确认的日常事务来谈，语气平实、态度开放，先说自己的顾虑再问对方想法。尴尬大多来自“不知道对方怎么想”，把话说明白，尴尬自然就少了。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>sp打手心</h4>
+        <p>围绕sp打手心主题的兴趣表达研究站点，提供教程要点、安全守则、场景解析与社区问答，帮助读者在自愿、知情、尊重的前提下形成健康认知。</p>
+        <p>内容仅作科普与经验分享，不构成任何专业建议。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#understand">主题解读</a></li>
+          <li><a href="#guide">实践指南</a></li>
+          <li><a href="#scenes">场景栏目</a></li>
+          <li><a href="#articles">社区资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#guide">sp打手心教程要点</a></li>
+          <li><a href="#understand">sp打手心安全指南</a></li>
+          <li><a href="#scenes">sp打手心适用场景</a></li>
+          <li><a href="#articles">sp打手心社区经验</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 sp打手心 · 兴趣表达研究小组</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var primaryNav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  primaryNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count')||btn.textContent.replace(/\D/g,''),10)||0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent='赞 '+(n-1);
+      }else{
+        btn.classList.add('active');
+        btn.textContent='赞 '+(n+1);
+        showToast('已点赞，感谢支持');
+      }
+    });
+    var initial=parseInt(btn.textContent.replace(/\D/g,''),10)||0;
+    btn.setAttribute('data-count',initial);
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent='☆ 收藏';
+      }else{
+        btn.classList.add('on');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var msg=btn.getAttribute('data-copy');
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast(msg);},function(){showToast(msg);});
+      }else{
+        showToast(msg);
+      }
+    });
+  });
+
+  /* 场景标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#sceneGrid .card');
+  var searchInput=document.getElementById('sceneSearch');
+  var emptyTip=document.getElementById('sceneEmpty');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||key.indexOf(kw)!==-1);
+      if(okCat&&okKw){card.style.display='';visible++;}
+      else{card.style.display='none';}
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('.icon').textContent=open?'×':'+';
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm=document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('ctaEmail').value.trim();
+    if(!email||email.indexOf('@')===-1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，我们将以温和频率推送更新');
+    ctaForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
